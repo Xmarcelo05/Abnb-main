@@ -11,5 +11,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Application\Application.csproj" />
+    <ProjectReference Include="..\Abnb-main.ServiceDefaults\Abnb-main.ServiceDefaults.csproj" />
   </ItemGroup>
 </Project>

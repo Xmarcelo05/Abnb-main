@@ -1,4 +1,6 @@
 <Solution>
+  <Project Path="Abnb-main.AppHost/Abnb-main.AppHost.csproj" />
+  <Project Path="Abnb-main.ServiceDefaults/Abnb-main.ServiceDefaults.csproj" />
   <Project Path="Api/Api.csproj" />
   <Project Path="Application/Application.csproj" />
   <Project Path="Domain/Domain.csproj" />
